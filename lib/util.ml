@@ -1,0 +1,5 @@
+(* read file content into one string *)
+let read_all path = In_channel.with_open_bin path In_channel.input_all
+
+(* read file content into list of strings *)
+let read_lines path = In_channel.with_open_bin path In_channel.input_lines
