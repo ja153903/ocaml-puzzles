@@ -1,7 +1,7 @@
 let rank c = String.index "roygbv" c
 
 let dist cur next =
-  let d = (((rank next - rank cur) mod 6) + 6) mod 6 in
+  let d = Util.pmod (rank next - rank cur) 6 in
   if d = 0 then 6 else d
 
 let part1 input =
