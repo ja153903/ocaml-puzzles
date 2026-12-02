@@ -19,6 +19,6 @@ let rearrange input =
 let part2 input = input |> rearrange |> part1
 
 let () =
-  let input = "./yr2026_d02.input" |> Util.read_all |> String.trim in
+  let input = "./yr2026_d02.input" |> Util.read_all in
   Printf.printf "part 1: %d\n" (part1 input);
   Printf.printf "part 2: %d\n" (part2 input)
