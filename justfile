@@ -8,3 +8,6 @@ fetch day year="2015":
         -b "session=$AOC_SESSION" \
         -o yr{{year}}_d{{day}}.input \
         "https://adventofcode.com/{{year}}/day/$(expr {{day}} + 0)/input"
+
+setup day year="2015":
+  cp template.ml yr{{year}}_d{{day}}.ml
