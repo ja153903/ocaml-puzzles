@@ -1,3 +1,3 @@
 (executables
- (names yr2026_d04)
+ (names yr2026_d05 yr2026_d06)
  (libraries util))
